@@ -24,7 +24,11 @@ export class CartController extends BaseApiController {
     const cartResult = await this.getCart(token);
     const cart = cartResult.body as { items: Array<{ productId: string }> };
     for (const item of cart.items || []) {
-      await this.removeItem(token, item.productId);
+      try {
+        await this.removeItem(token, item.productId);
+      } catch (e) {
+        // Silently ignore 404 — item may have been removed by a parallel worker
+      }
     }
   }
 

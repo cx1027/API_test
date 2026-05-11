@@ -34,7 +34,7 @@ npm install
 # Install Playwright browsers
 npx playwright install chromium
 
-# Run all tests
+# Run all tests (tests run sequentially to avoid shared cart state conflicts)
 npx playwright test
 
 # Run with UI mode
