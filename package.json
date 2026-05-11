@@ -1,0 +1,21 @@
+{
+  "name": "bidshop-api-tests",
+  "version": "1.0.0",
+  "description": "Playwright API test suite for Bidshop e-commerce platform",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.52.0",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "dotenv": "^16.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3"
+  }
+}
