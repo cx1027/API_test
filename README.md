@@ -15,6 +15,7 @@ Playwright API test suite for the Bidshop e-commerce platform. Tests cover authe
 
 - Node.js 18+
 - Frontend and backend servers must be running before executing tests
+- Create the test account below.
 
 ### Test Account
 
